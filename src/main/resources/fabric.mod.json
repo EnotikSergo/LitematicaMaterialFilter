@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "litematicafilter",
+  "version": "${version}",
+  "name": "Litematica Material Filter",
+  "description": "Litematica addon: filtering materials in the Info HUD by search query",
+  "authors": [
+    "EnotikSergo"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/litematica-material-filter",
+    "sources": "https://github.com/EnotikSergo/litematicamaterialfilter"
+  },
+  "license": "MIT",
+  "icon": "assets/litematicafilter/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.enotiksergo.litematicafilter.LitematicaFilterMod"
+    ],
+    "client": [
+      "com.enotiksergo.litematicafilter.client.LitematicaFilterClient"
+    ]
+  },
+  "mixins": [
+    "litematicafilter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.2",
+    "litematica": "*",
+    "malilib": "*"
+  }
+}

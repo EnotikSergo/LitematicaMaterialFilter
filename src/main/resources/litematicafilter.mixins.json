@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.enotiksergo.litematicafilter.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
+  "client": [
+    "GuiMaterialListMixin",
+    "ChunkCacheSchematicMixin",
+    "ChunkRendererSchematicVboMixin",
+    "SchematicOverlayMixin",
+    "WorldRendererSchematicMixin",
+    "RayTraceUtilsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
