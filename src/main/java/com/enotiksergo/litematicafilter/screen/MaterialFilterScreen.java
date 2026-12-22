@@ -333,7 +333,9 @@ public class MaterialFilterScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(@NotNull GuiGraphicsExtractor ctx, int mx, int my, float delta) {
+    public void extractRenderState(@NotNull GuiGraphicsExtractor ctx) {
+        int mx = ctx.mouseX();
+        int my = ctx.mouseY();
         this.g = ctx;
         this.drawing = true;
         hits.clear();
@@ -375,7 +377,8 @@ public class MaterialFilterScreen extends Screen {
         listData = showsRaw() ? MaterialData.getRawMaterials(config.getRawDepth()) : data;
         drawLeft(PAD_X, bodyY, leftW, bodyBottom - bodyY, listData, mouseX, mouseY);
 
-        searchField.extractRenderState(ctx, mouseX, mouseY, delta);
+        ctx.extractWithoutMouse(() -> searchField.extractRenderState(ctx));
+        if (searchField.isMouseOver(mouseX, mouseY)) ctx.requestCursor(CursorTypes.IBEAM);
 
         for (int i = hits.size() - 1; i >= 0; i--) {
             Hit hit = hits.get(i);
@@ -390,7 +393,7 @@ public class MaterialFilterScreen extends Screen {
         }
         pose.popMatrix();
 
-        super.extractRenderState(ctx, mx, my, delta);
+        super.extractRenderState(ctx);
     }
 
     private int toWindowX(double x) {

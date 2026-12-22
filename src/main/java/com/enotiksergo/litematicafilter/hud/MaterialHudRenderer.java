@@ -5,7 +5,6 @@ import com.enotiksergo.litematicafilter.config.HudConfig;
 import com.enotiksergo.litematicafilter.materials.MaterialData;
 import com.enotiksergo.litematicafilter.materials.TreeNode;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
@@ -54,7 +53,7 @@ public class MaterialHudRenderer {
     private static KeyMapping prevKey;
     private static KeyMapping nextKey;
 
-    public static void render(GuiGraphicsExtractor ctx, DeltaTracker tickDelta) {
+    public static void render(GuiGraphicsExtractor ctx) {
         FilterConfig config = FilterConfig.getInstance();
         if (!config.isShowMaterialHud()) return;
         Minecraft mc = Minecraft.getInstance();

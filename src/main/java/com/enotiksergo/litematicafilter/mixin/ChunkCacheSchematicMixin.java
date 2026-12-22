@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-@Mixin(targets = { "fi.dy.masa.litematica.render.schematic.ChunkCacheSchematic" }, remap = false)
+@Mixin(targets = { "fi.dy.masa.litematica.render.schematic.cache.ChunkCacheSchematic" }, remap = false)
 public class ChunkCacheSchematicMixin {
 
     @Inject(method = { "getBlockState" }, at = { @At("RETURN") }, cancellable = true, require = 0)

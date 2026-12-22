@@ -1,8 +1,8 @@
 package com.enotiksergo.litematicafilter.mixin;
 
 import com.enotiksergo.litematicafilter.config.FilterConfig;
-import fi.dy.masa.litematica.render.schematic.BlockModelRendererSchematic;
-import fi.dy.masa.litematica.render.schematic.IBlockOutputSchematic;
+import fi.dy.masa.litematica.render.schematic.block.BlockModelRendererSchematic;
+import fi.dy.masa.litematica.render.schematic.block.IBlockOutputSchematic;
 import net.minecraft.client.renderer.block.BlockAndTintGetter;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
